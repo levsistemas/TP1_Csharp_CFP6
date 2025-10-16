@@ -1,0 +1,10 @@
+C:\Users\Lean\Desktop\TP_C#_20251016\TP\TP\bin\Debug\TP.exe.config
+C:\Users\Lean\Desktop\TP_C#_20251016\TP\TP\bin\Debug\TP.exe
+C:\Users\Lean\Desktop\TP_C#_20251016\TP\TP\bin\Debug\TP.pdb
+C:\Users\Lean\Desktop\TP_C#_20251016\TP\TP\obj\Debug\TP.csproj.AssemblyReference.cache
+C:\Users\Lean\Desktop\TP_C#_20251016\TP\TP\obj\Debug\TP.Form1.resources
+C:\Users\Lean\Desktop\TP_C#_20251016\TP\TP\obj\Debug\TP.Properties.Resources.resources
+C:\Users\Lean\Desktop\TP_C#_20251016\TP\TP\obj\Debug\TP.csproj.GenerateResource.cache
+C:\Users\Lean\Desktop\TP_C#_20251016\TP\TP\obj\Debug\TP.csproj.CoreCompileInputs.cache
+C:\Users\Lean\Desktop\TP_C#_20251016\TP\TP\obj\Debug\TP.exe
+C:\Users\Lean\Desktop\TP_C#_20251016\TP\TP\obj\Debug\TP.pdb
